@@ -1,0 +1,40 @@
+# Dify Plugin Manager Configuration
+# Copy this file and customize for your environment.
+
+# Dify instance connection
+dify:
+  # Base URL of your Dify API server (no trailing slash)
+  base_url: "http://localhost/console/api"
+
+  # Dify Marketplace URL
+  marketplace_url: "https://marketplace.dify.ai/api/v1"
+
+# Plugin installation defaults
+install:
+  # Default installation source: marketplace, github, or local
+  default_source: "marketplace"
+
+  # Timeout in seconds for installation operations
+  timeout: 120
+
+  # Whether to wait for async installation tasks to complete
+  wait_for_completion: true
+
+  # Poll interval (seconds) when waiting for task completion
+  poll_interval: 5
+
+# Search defaults
+search:
+  # Default page size for marketplace browsing
+  page_size: 40
+
+  # Default sort order: "popular", "newest", or "name"
+  sort_by: "popular"
+
+  # Default sort direction: "asc" or "desc"
+  sort_order: "desc"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
